@@ -17,4 +17,4 @@ Cut an app release and publish it everywhere users get it. Success = every check
    Check: `curl -s https://papacasper.com/downloads/Squeeze.apk | sha256sum` equals the release `.sha256`.
 7. Discord #downloads (channel `1539101615355723836`, discord-mcp tools): read the channel, post the new embed first (title `Squeeze <versionName>`, description = download link `https://papacasper.com/downloads/Squeeze.apk` + releases page, a field with the changelog), then delete the previous release post. Exactly one release post remains.
 8. Phone (if on adb): `adb install -r` the release APK.
-9. Record the release (version, message id, sha256) in the vault project note `01-Projects/Claude-Projects/discord-compressor.md`.
+9. Record the release (version, message id, sha256) in the vault project note `Projects/discord-compressor.md`.
